@@ -11,7 +11,7 @@
 * **Git技能**<br>
   * github使用指导<br>
   * wiki使用指导<br>
-  * 必备工具与建议<br>
+  * [必备工具与建议](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/%E5%BF%85%E5%A4%87%E5%B7%A5%E5%85%B7%E4%B8%8E%E4%B8%80%E4%BA%9B%E5%BB%BA%E8%AE%AE)<br>
   * [提问的智慧](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/%E6%8F%90%E9%97%AE%E7%9A%84%E6%99%BA%E6%85%A7)<br>
   * [经典必读eBook](https://github.com/jyfc/ebook)<br>
 * **程序猿标配技能**<br>

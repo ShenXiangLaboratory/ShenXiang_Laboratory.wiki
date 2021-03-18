@@ -17,7 +17,7 @@
 * **程序猿标配技能**<br>
   * cpp<br>
   * C#<br>
-  * java<br>
+  * [java](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/Java)<br>
   * python<br>
   * linux<br>
   * mysql<br>

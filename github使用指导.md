@@ -4,10 +4,10 @@
 ## 注册与配置 ##
 * 注册不在叙述[自行解决](https://github.com/)，如果下载过[Github Desktop应用程序](https://desktop.github.com/)可以跳过下面的配置说明
 * 配置:
-  * 本地创建ssh，$ ssh-keygen -t rsa -C "uremail@uremail.com"，邮箱与github上注册的邮箱保持一致。
-  * 默认清空下会在~/目录下生成.ssh文件夹，进去，打开id_rsa.pub，复制里面的key。
+  * 本地创建ssh，`$ ssh-keygen -t rsa -C "uremail@uremail.com"`，邮箱与github上注册的邮箱保持一致。
+  * 默认清空下会在~/目录下生成`.ssh`文件夹，进去，打开`id_rsa.pub`，复制里面的key。
   * 在github上，进入 Account Settings（账户配置），选择左边的SSH Keys，Add SSH Key,title无所谓，粘贴刚刚的key。
-  * 验证，$ ssh -T git@github.com，第一次需输入yes，之后就会看到：You've successfully authenticated, but GitHub does not provide shell access
+  * 验证，`$ ssh -T git@github.com`，第一次需输入`yes`，之后就会看到：`You've successfully authenticated, but GitHub does not provide shell access`
 ## 代码上线 ##
 ### 1.clone repository ###
 

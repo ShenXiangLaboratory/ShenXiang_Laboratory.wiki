@@ -11,5 +11,5 @@
 ## 代码上线 ##
 ### 1.clone repository ###
 
-使用git clone https://github.com/syuctacm/syuctacm.git命令获取最新的代码。如果本地之前以及存在该项目，最简单的方式就在直接把对应的文件目录删除，然后clone下最新的代码。
-clone代码时会要求输入用户名和密码，直接输入自己的用户名和密码即可。
+使用`git clone https://github.com/syuctacm/syuctacm.git`命令获取最新的代码。如果本地之前以及存在该项目，最简单的方式就在直接把对应的文件目录删除，然后clone下最新的代码。
+`clone`代码时会要求输入用户名和密码，直接输入自己的用户名和密码即可。

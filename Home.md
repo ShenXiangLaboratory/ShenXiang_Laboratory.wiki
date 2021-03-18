@@ -12,7 +12,7 @@
   * github使用指导<br>
   * wiki使用指导<br>
   * 必备工具与建议<br>
-  * 提问的智慧<br>
+  * [提问的智慧](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/%E6%8F%90%E9%97%AE%E7%9A%84%E6%99%BA%E6%85%A7)<br>
   * 经典必读eBook<br>
 * **程序猿标配技能**<br>
   * cpp<br>

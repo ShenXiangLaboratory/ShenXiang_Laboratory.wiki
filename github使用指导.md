@@ -5,7 +5,7 @@
   * [[代码上线|]]
 * [[第二阶段|]]
   * [[git常用命令|]]
-* [第三阶段](#https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC/#%E7%AC%AC%E4%B8%89%E9%98%B6%E6%AE%B5)
+* [第三阶段](#https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E7%AC%AC%E4%B8%89%E9%98%B6%E6%AE%B5)
   * [[生命周期|]]
   * [[分支与子项目|]]
   * [[多人协作|]]

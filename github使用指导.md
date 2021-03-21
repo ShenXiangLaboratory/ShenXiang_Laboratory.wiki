@@ -1,5 +1,5 @@
 # 目录 #
-* [第一阶段](#第一章)
+* [第一阶段](#https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC/_edit#%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5)
   * [[什么是github|]]
   * [[注册与配置|]]
   * [[代码上线|]]

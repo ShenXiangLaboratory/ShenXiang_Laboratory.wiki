@@ -37,3 +37,45 @@ wrapped in a code block.</pre>
 像代码块一样，代码片将以等宽字体显示。 Markdown和HTML在其中不起作用。 请注意，与代码块不同，代码跨度要求您手动去除里面所有的HTML语句！
 
 如果您的代码本身包含反引号，则可能需要使用多个反引号作为分隔符： `The name ``Tuple``2`` is a valid .NET type name.`
+## 表 ##
+表仅在文档页面中可用。
+
+用`|`分隔列创建表。 每列中的第二行必须至少有三个`-`。
+<pre>
+Header | Header
+------ | ------
+Cell   | Cell  </pre>
+| Header | Header |
+|   ---  |   ---  |
+|  Cell  |  Cell  |
+
+斜体，粗体和链接在表单元格中是合法的。 开头和结尾的`|`是可选的。
+# 结束行 #
+用两个空格结束一行，相当于`<br\>`
+
+wiki中用`<br>`来强制换行，或者使用空一行的方法来结束一行
+# 字体 #
+<pre>*This is italicized*, and so is _this_.
+**This is bold**, and so is __this__.
+Use ***italics and bold together*** if you ___have to___.</pre>
+*This is italicized*, and so is _this_.
+
+**This is bold**, and so is __this__.
+
+Use ***italics and bold together*** if you ___have to___.
+
+您还可以选择文本，然后按`CTRL + I`或`CTRL + B`分别切换斜体或粗体。
+
+你可以使用`<strike>删除线</strike>或<u>下划线</u>`。
+## 连接 ##
+### 基础连接 ###
+有三种写链接的方式。 每个都比上一个更容易阅读：
+<pre>Here's an inline link to [Google](http://www.google.com/).
+Here's a reference-style link to [Google][1].
+Here's a very readable link to [Yahoo!][yahoo].
+
+  [1]: http://www.google.com/
+  [yahoo]: http://www.yahoo.com/</pre>
+您还可以选择文本，然后按`CTRL + L`使其成为链接，或按`CTRL + L`，而不选择任何文本，以便在当前位置插入链接。
+
+链接定义可以出现在文档的任何位置`-`在使用它们的位置之前或之后。 链接定义名称`[1]`和`[yahoo]`可以是任何唯一的字符串，不区分大小写; `[yahoo]`与`[YAHOO]`相同。

@@ -26,3 +26,72 @@
 做完commit之后，你需要把你做修改上传到github上面，就可以使用`git push`上传代码。
 
 以上内容看完后就理论上就可以入门学习git了。当然还需要理解git的各种概念与相关的命令才行。
+
+# 第二阶段 #
+## git常用命令 ##
+### 1.git help ###
+当你学会了`help`命令时，你就完全具备了学习命令行操作的能力。 但是学习git的关键是理解git如何管理代码。
+### 1.5git config ###
+`git config`命令用于配置自己的`Git`工作环境。 如，配置全局用户：`git config --global user.name "feng" git config --global user.email feng@example.com`更多操作自己学习。
+
+这里只给些通俗但不专业的提示。
+### 2.git pull ###
+命令的作用是，取回远程主机某个分支的更新，再与本地的指定分支合并。它的完整格式稍稍有点复杂。
+
+一般都是取回远程主机`master`分支的更新，与本地合并，起到更新本地库的作用。
+
+push 代码之前，使用这个命令更新下本地，才能顺利`push`
+
+事实上，这个命令是`git fetch`与`git merge`的组合。
+### 3.git log ###
+很重要的命令，可以显示`commit`的历史日志。主要用于版本回滚。
+红线上是`commit id`
+### 4.git reflog ###
+该命令管理在`reflog`中记录的信息。可以查看本地所有`commit`的记录。主要用于版本的滚回。滚回，不是回滚，自己体会。
+### 5.git reset ###
+更改代码版本到某一次提交的版本，查看历史版本使用上面介绍过的两个命令`git log`and`git reflog`
+
+`git reset commit_id` 其中`commit_id`就是上面两步中的`commit id`
+### 6.git tag ###
+给代码打一个标签，这个命令的重要性体现在日后工作中。这里作为了解。
+
+大致流程是：写代码，添加并且写commit (add, commit)，然后`git push`（第一次），tag（`git tag` xxxx.xx.x），然后`git push --tags`(第二次push)。
+### 7.git status 和 git diff ###
+`git status`记录每次更新到仓库，可以查看当前哪些文件被修改。
+
+`git diff`查看尚未暂存的文件更新了哪些部分，可以查看在上个版本的基础上，你所修改的具体内容。
+### 8.git fetch 和 git branch ###
+`git fetch <远程主机名>`将某个远程主机的更新，全部取回本地。
+
+取回指定更新使用：`git fetch <远程主机名> <分支名>`
+
+取回更新后可以使用`git branch <-r 用来查看远程分支> <-a 查看所有分支>`
+### 9.git checkout 和 git merge ###
+`git checkout`可以查看当前所在分支。`git checkout [<选项>] <分支> `可以转换到指定分支。（查看所有分支用git branch -a）
+
+在8的基础上，使用`git merge origin/master`合并本地与远程master分支，这种操作的结果等价于`git pull`
+
+在8的基础上，也可以merge到其他分支，比如先使用`git checkout -b newBrach origin/master在origin/master`的基础上，创建一个新分支，然后`git merge newBranch`合并远程与新分支。
+# 第三阶段 #
+## 生命周期等概念 ##
+## 分支和子项目相关概念 ##
+## 多人协作 ##
+### 如果没有push权限 ###
+第一步：在github上点击fork后就能在你的账号下创建一个副本
+
+第二步：对你的副本仓库修改，然后`add commit push`
+
+第三步：`git pull upstream`其中upstream为项目所有者账号下的的仓库clone地址
+
+第四步：在github界面里点击pull request创建一个PR，项目所有者看到PR，确认没问题后就会merge到他的master分支
+### 有push权限 ###
+那么就不用fork副本了，但是规定需要自己新建一个分支，然后操作分支，最后和上面第四步一样
+
+UI工具推荐：Source tree
+
+更系统的学习可以参考：<br>
+[官方文档](https://git-scm.com/book/zh/v2)
+
+[git - 简明指南](http://rogerdudler.github.io/git-guide/index.zh.html)
+
+[廖雪峰的网络日志](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)

@@ -1,14 +1,14 @@
 # 目录 #
 * [第一阶段](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5)
-  * [什么是github]()
-  * [注册与配置]()
-  * [代码上线]()
-* [第二阶段]()
-  * [git常用命令]()
+  * [什么是github](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E4%BB%80%E4%B9%88%E6%98%AFgithub)
+  * [注册与配置](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E6%B3%A8%E5%86%8C%E4%B8%8E%E9%85%8D%E7%BD%AE)
+  * [代码上线](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E4%BB%A3%E7%A0%81%E4%B8%8A%E7%BA%BF)
+* [第二阶段](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5)
+  * [git常用命令](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#git%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
 * [第三阶段](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E7%AC%AC%E4%B8%89%E9%98%B6%E6%AE%B5)
-  * [生命周期]()
-  * [分支与子项目]()
-  * [多人协作]()
+  * [生命周期](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F%E7%AD%89%E6%A6%82%E5%BF%B5)
+  * [分支与子项目](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E5%88%86%E6%94%AF%E5%92%8C%E5%AD%90%E9%A1%B9%E7%9B%AE%E7%9B%B8%E5%85%B3%E6%A6%82%E5%BF%B5)
+  * [多人协作](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/github%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E5%A4%9A%E4%BA%BA%E5%8D%8F%E4%BD%9C)
 
 
 # 第一阶段 #

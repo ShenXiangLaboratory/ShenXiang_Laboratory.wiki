@@ -1,3 +1,26 @@
+# 目录 #
+* 内部链接
+  * 代码片
+  * 表格
+* 结束行
+* 字体与线
+* 外部连接
+  * 基础连接
+  * 高级连接
+* 裸网址
+* 标题头
+* 分隔行
+* 列表
+  * 简单列表
+  * 高级列表：嵌套
+* 引用
+  * 简单引用块
+  * 高级引用块
+* 图片
+* 内联HTML
+* Need More Detail?
+  * 表情
+  * diff语法
 # 内部链接 #
 主要用于创建目录，和重定向文章
 
@@ -79,3 +102,195 @@ Here's a very readable link to [Yahoo!][yahoo].
 您还可以选择文本，然后按`CTRL + L`使其成为链接，或按`CTRL + L`，而不选择任何文本，以便在当前位置插入链接。
 
 链接定义可以出现在文档的任何位置`-`在使用它们的位置之前或之后。 链接定义名称`[1]`和`[yahoo]`可以是任何唯一的字符串，不区分大小写; `[yahoo]`与`[YAHOO]`相同。
+
+### 高级连接 ###
+链接可以有一个标题属性，它将显示在悬停上。 标题属性也可以添加; 如果链接本身不足以告诉用户他们要去哪里，这是很有用的。
+<pre>
+Here's a <span class="hi">[poorly-named link](http://www.google.com/ "Google")</span>.
+Never write "[click here][^2]".
+Visit [us][web].
+  [^2]: http://www.w3.org/QA/Tips/noClickHere
+        (Advice against the phrase "click here")
+  [web]: https://stackoverflow.com/ "Stack Overflow"</pre>
+您还可以使用标准的HTML超链接语法。
+
+`<a href="http://example.com" title="example">example</a> `
+## 裸网址 ##
+我们修改了我们的Markdown解析器来支持“裸”网址（在大多数但并非所有情况下 - 请注意您网址中的异常字符）; 他们将自动转换为链接：
+` I often visit http://example.com. `
+通过将URL包围在尖括号中来强制URL：
+
+`I often visit <http://example.com>?`
+网址可以是相对的或完整的。
+## 标题头 ##
+下划线文字，使两个`<h1> <h2>`顶层标题：
+<pre>
+Header 1
+========
+Header 2
+--------
+</pre>
+您还可以选择文本，然后按`CTRL + H`来浏览不同的标题样式。
+
+`=`或`-`符号的数量无关紧要; 一个会奏效 但是使用足够的内容可以使文本更简洁。
+
+使用哈希标记：
+<pre>
+# Header 1 #
+## Header 2 ##
+### Header 3 ###
+</pre>
+结尾的`#`号是可选的
+## 行规则 ##
+通过在行上放置三个或多个连字符，星号或下划线，插入一个行`<hr/>`：
+<pre>
+Rule #1
+---
+Rule #2
+*******
+Rule #3
+___
+</pre>
+符号之间有空格也合法
+<pre>
+Rule #4   
+- - - -
+</pre>
+你也可以按`CTRL+R`来插入一行.
+## 列表 ##
+### 简单列表 ###
+一个项目符号`<ul>`列表：
+<pre>
+- Use a minus sign for a bullet
++ Or plus sign
+* Or an asterisk
+</pre>
+一个编号`<ol>`列表：
+<pre>
+1. Numbered lists are easy
+2. Markdown keeps track of the numbers for you
+7. So this will be item 3.
+</pre>
+您还可以选择文本，然后按`CTRL + U`或`CTRL + O`分别切换项目符号或编号列表。
+
+双排列表：
+<pre>
+- This list gets wrapped in <p> tags
+ 
+- So there will be extra space between items
+</pre>
+复选框列表
+- [x] 需求列表
+- [x] 系统设计
+- [x] 详细设计
+- [ ] 编码
+- [ ] 测试
+- [ ] 交付
+### 高级列表：嵌套 ###
+将其他Markdown块放在列表中; 只需为每个嵌套级别缩进四个空格：
+
+<pre>
+1. Lists in a list item:
+    - Indented four spaces.
+        * indented eight spaces.
+    - Four spaces again.
+2.  Multiple paragraphs in a list items:
+    It's best to indent the paragraphs four spaces
+    You can get away with three, but it can get
+    confusing when you nest other things.
+    Stick to four.
+ 
+    We indented the first line an extra space to align
+    it with these paragraphs. In real use, we might do
+    that to the entire list so that all items line up.
+ 
+    This paragraph is still part of the list item, but it looks messy to humans. So it's a good idea to wrap your nested paragraphs manually, as we did with the first two.
+ 
+3. Blockquotes in a list item:
+ 
+    > Skip a line and
+    > indent the >'s four spaces.
+ 
+4. Preformatted text in a list item:
+ 
+        Skip a line and indent eight spaces.
+        That's four spaces for the list
+        and four to trigger the code block.
+</pre>
+## 引用 ##
+### 简单引用块 ###
+在任何行的开头添加一个`>`来创建一个引用块。
+<pre>
+> The syntax is based on the way email programs
+> usually do quotations. You don't need to hard-wrap
+> the paragraphs in your blockquotes, but it looks much nicer if you do.  Depends how lazy you feel.
+</pre>
+或者按`CTRL+Q`
+### 高级引用块 ###
+要将其他Markdown块放在引用中，只需添加一个>后跟一个空格：
+<pre>
+> The > on the blank lines is optional.
+> Include it or don't; Markdown doesn't care.
+> 
+> But your plain text looks better to
+> humans if you include the extra `>`
+> between paragraphs.</pre>
+引用里引用
+<pre>
+> A standard blockquote is indented
+> > A nested blockquote is indented more
+> > > > You can nest to any depth.</pre>
+引用列表
+<pre>
+> - A list in a blockquote
+> - With a &gt; and space in front of it
+>    * A sublist
+</pre>
+在引用中预格式化的文本：
+<pre>
+>     Indent five spaces total.  The first
+>     one is part of the blockquote designator.
+</pre>
+## 图片 ##
+和链接很像，但是在他们面前有一个惊叹号：
+
+`![Valid XHTML](http://w3.org/Icons/valid-xhtml10). `
+
+也可以按`CTRL+G`
+
+方括号中的单词是替代文本，如果浏览器无法显示图像，则会显示该文本。 确保为屏幕阅读软件包含有意义的替代文本。
+
+像链接一样，图像使用参考语法和标题：
+<pre>
+This page is ![valid XHTML][checkmark].
+ 
+[checkmark]: http://w3.org/Icons/valid-xhtml10
+             "What are you smiling at?"
+</pre>
+注意：Markdown当前不支持图像的最短参考语法：
+
+`Here's a broken ![checkmark].`
+
+但是您可以使用稍微更详细的隐式参考名称：
+
+`This ![checkmark][] works.`
+
+引用名称也用作替代文本。
+
+您还可以使用标准的HTML图像语法，这允许您缩放图像的宽度和高度。
+
+`<img src="http://example.com/sample.png" width="100" height="100">`
+
+地址可以是相对的或完整的。
+## 内联HTML ##
+不常用就不多写了，有点前端基础就明白了，有兴趣可以看这个连接。 [HTML](https://stackoverflow.com/editing-help#html)
+## Need More Detail? ##
+查看[official Markdown syntax reference page.](https://daringfireball.net/projects/markdown/syntax)
+### 表情 ###
+去官网查看表情对应的符号码：http://www.emoji-cheat-sheet.com
+
+### diff语法 ###
+```diff
++ 白毛浮绿水
+- 红掌拨清波
+```

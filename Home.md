@@ -18,7 +18,7 @@
   * cpp<br>
   * C#<br>
   * [java](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/Java)<br>
-  * python<br>
+  * [python](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/Python)<br>
   * linux<br>
   * mysql<br>
   * mongodb<br>

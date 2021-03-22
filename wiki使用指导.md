@@ -1,10 +1,10 @@
 # 目录 #
-* 内部链接
-  * 代码片
-  * 表格
-* 结束行
-* 字体与线
-* 外部连接
+* [内部链接](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/wiki%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E5%86%85%E9%83%A8%E9%93%BE%E6%8E%A5)
+  * [代码片](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/wiki%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E4%BB%A3%E7%A0%81%E7%89%87)
+  * [表格](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/wiki%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E8%A1%A8)
+* [结束行](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/wiki%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E7%BB%93%E6%9D%9F%E8%A1%8C)
+* [字体与线](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/wiki%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E5%AD%97%E4%BD%93)
+* [外部连接](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/wiki%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E8%BF%9E%E6%8E%A5)
   * 基础连接
   * 高级连接
 * 裸网址
@@ -21,6 +21,9 @@
 * Need More Detail?
   * 表情
   * diff语法
+
+***
+
 # 内部链接 #
 主要用于创建目录，和重定向文章
 

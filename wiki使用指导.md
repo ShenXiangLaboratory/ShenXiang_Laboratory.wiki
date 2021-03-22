@@ -5,7 +5,7 @@
 * [结束行](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/wiki%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E7%BB%93%E6%9D%9F%E8%A1%8C)
 * [字体与线](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/wiki%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E5%AD%97%E4%BD%93)
 * [外部连接](https://github.com/ShenXiangLaboratory/ShenXiang_Laboratory/wiki/wiki%E4%BD%BF%E7%94%A8%E6%8C%87%E5%AF%BC#%E8%BF%9E%E6%8E%A5)
-  * 基础连接
+  * [基础连接](#基础连接)
   * 高级连接
 * 裸网址
 * 标题头
